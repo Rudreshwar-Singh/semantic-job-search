@@ -1,0 +1,744 @@
+[
+  {
+    "id": 1,
+    "title": "Backend SDE Intern",
+    "company": "Sprinklr",
+    "location": "Gurugram",
+    "experience_level": "Intern",
+    "skills": [
+      "PostgreSQL",
+      "Kubernetes",
+      "Java",
+      "REST APIs"
+    ],
+    "description": "As a Backend SDE Intern on the Core Backend team at Sprinklr (Gurugram), you will help prototype and evaluate high-throughput distributed microservices. In this role, you will leverage PostgreSQL, Kubernetes, Java with REST APIs to reduce p99 latency and scale core transactional data stores. You will participate in code reviews, design discussions, and mentored sprint deliveries."
+  },
+  {
+    "id": 2,
+    "title": "Platform Engineer",
+    "company": "PhonePe",
+    "location": "Hyderabad",
+    "experience_level": "Mid",
+    "skills": [
+      "Triton",
+      "Kubernetes",
+      "Python",
+      "Terraform",
+      "AWS",
+      "Ray"
+    ],
+    "description": "Join PhonePe's Cloud & MLOps team (Hyderabad) as a Platform Engineer to scale and optimize GPU cluster orchestration and model serving. You will work extensively with Triton, Kubernetes, Python, alongside Terraform, to harden release pipelines and streamline developer tooling. You will collaborate with product managers and peer engineers to balance reliability, speed, and business impact."
+  },
+  {
+    "id": 3,
+    "title": "Junior AI Engineer",
+    "company": "Gupshup",
+    "location": "Hyderabad",
+    "experience_level": "Fresher",
+    "skills": [
+      "PyTorch",
+      "Docker",
+      "LangChain",
+      "OpenAI API",
+      "Hugging Face"
+    ],
+    "description": "Join the Applied AI group at Gupshup (Hyderabad) as a Junior AI Engineer working closely with leads on multi-agent orchestration workflows. In this role, you will leverage PyTorch, Docker, LangChain with OpenAI API to build low-latency inference services and evaluate response quality."
+  },
+  {
+    "id": 4,
+    "title": "UI Engineering Intern",
+    "company": "Postman",
+    "location": "Hyderabad",
+    "experience_level": "Intern",
+    "skills": [
+      "JavaScript",
+      "HTML5",
+      "Playwright",
+      "CSS3",
+      "Next.js",
+      "Redux"
+    ],
+    "description": "Join Postman's Web Platform team as a UI Engineering Intern in Hyderabad and gain hands-on experience building core web vitals and frontend bundle optimization. You will work extensively with JavaScript, HTML5, Playwright, alongside CSS3, to craft modular UI components and maintain automated browser tests. You will participate in code reviews, design discussions, and mentored sprint deliveries."
+  },
+  {
+    "id": 5,
+    "title": "Data Analyst",
+    "company": "Chargebee",
+    "location": "Bengaluru",
+    "experience_level": "Fresher",
+    "skills": [
+      "SQL",
+      "Python",
+      "Looker",
+      "BigQuery"
+    ],
+    "description": "Chargebee is hiring a Data Analyst in Bengaluru to help design, build, and maintain executive KPI dashboards and self-serve reporting. You will work extensively with SQL, Python, Looker, alongside BigQuery, to build clean data marts and surface clear insights for stakeholders."
+  },
+  {
+    "id": 6,
+    "title": "Search & Relevance Engineer",
+    "company": "Krutrim",
+    "location": "Gurugram",
+    "experience_level": "Mid",
+    "skills": [
+      "PyTorch",
+      "BM25",
+      "Sentence-Transformers",
+      "Hugging Face"
+    ],
+    "description": "Krutrim seeks an experienced Search & Relevance Engineer in Gurugram to own the architecture and delivery of query understanding and named-entity extraction. Day-to-day responsibilities include using PyTorch, BM25, Sentence-Transformers and Hugging Face to serve fast semantic search endpoints across structured and unstructured data."
+  },
+  {
+    "id": 7,
+    "title": "Junior Data Scientist",
+    "company": "CRED",
+    "location": "Remote",
+    "experience_level": "Fresher",
+    "skills": [
+      "A/B Testing",
+      "Statistics",
+      "Scikit-learn",
+      "Jupyter"
+    ],
+    "description": "As a Junior Data Scientist at CRED remotely, you will contribute production code and tests supporting funnel diagnostics and statistical forecasting. In this role, you will leverage A/B Testing, Statistics, Scikit-learn with Jupyter to analyze large behavioral datasets and validate hypotheses rigorously."
+  },
+  {
+    "id": 8,
+    "title": "GenAI Engineering Intern",
+    "company": "Swiggy",
+    "location": "Gurugram",
+    "experience_level": "Intern",
+    "skills": [
+      "Hugging Face",
+      "PyTorch",
+      "FastAPI",
+      "Docker",
+      "RAG"
+    ],
+    "description": "Swiggy is looking for a GenAI Engineering Intern (Gurugram) to collaborate with engineers on multi-agent orchestration workflows. You will work extensively with Hugging Face, PyTorch, FastAPI, alongside Docker, to build low-latency inference services and evaluate response quality. You will participate in code reviews, design discussions, and mentored sprint deliveries."
+  },
+  {
+    "id": 9,
+    "title": "Full-Stack Developer Intern",
+    "company": "Sprinklr",
+    "location": "Gurugram",
+    "experience_level": "Intern",
+    "skills": [
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Python",
+      "Docker",
+      "GraphQL"
+    ],
+    "description": "Sprinklr is looking for a Full-Stack Developer Intern (Gurugram) to collaborate with engineers on internal developer and operations portals. Day-to-day responsibilities include using React, TypeScript, PostgreSQL and Python to deliver responsive user experiences backed by clean APIs. Strong fundamentals in problem solving and collaborative Git workflows will help you succeed."
+  },
+  {
+    "id": 10,
+    "title": "GenAI Engineering Intern",
+    "company": "PhonePe",
+    "location": "Bengaluru",
+    "experience_level": "Intern",
+    "skills": [
+      "Python",
+      "RAG",
+      "FAISS",
+      "Docker",
+      "FastAPI"
+    ],
+    "description": "As a GenAI Engineering Intern on the Applied AI team at PhonePe (Bengaluru), you will help prototype and evaluate semantic search and vector indexing. In this role, you will leverage Python, RAG, FAISS with Docker to index domain corpora and improve retrieval precision."
+  },
+  {
+    "id": 11,
+    "title": "Associate Data Scientist",
+    "company": "Zerodha",
+    "location": "Hyderabad",
+    "experience_level": "Fresher",
+    "skills": [
+      "XGBoost",
+      "Scikit-learn",
+      "Python",
+      "Jupyter"
+    ],
+    "description": "Zerodha is hiring an Associate Data Scientist in Hyderabad to help design, build, and maintain experimentation and causal inference frameworks. You will work extensively with XGBoost, Scikit-learn, Python, alongside Jupyter, to translate statistical findings into actionable product models. You will partner with cross-functional teams while growing through peer reviews and production ownership."
+  },
+  {
+    "id": 12,
+    "title": "Junior ML Engineer",
+    "company": "Krutrim",
+    "location": "Gurugram",
+    "experience_level": "Fresher",
+    "skills": [
+      "Scikit-learn",
+      "PyTorch",
+      "MLflow",
+      "Python"
+    ],
+    "description": "Krutrim is hiring a Junior ML Engineer in Gurugram to help design, build, and maintain automated fraud and anomaly detection systems. In this role, you will leverage Scikit-learn, PyTorch, MLflow with Python to monitor model drift and optimize feature pipelines. You will partner with cross-functional teams while growing through peer reviews and production ownership."
+  },
+  {
+    "id": 13,
+    "title": "Senior Data Analyst",
+    "company": "Atlassian",
+    "location": "Bengaluru",
+    "experience_level": "Mid",
+    "skills": [
+      "Excel",
+      "Looker",
+      "Power BI",
+      "Python",
+      "BigQuery",
+      "Pandas"
+    ],
+    "description": "Atlassian seeks an experienced Senior Data Analyst in Bengaluru to own the architecture and delivery of marketplace supply and demand health metrics. In this role, you will leverage Excel, Looker, Power BI with Python to audit metric definitions and automate recurring reporting suites. Proven experience debugging production bottlenecks and championing engineering best practices is valued."
+  },
+  {
+    "id": 14,
+    "title": "Associate LLM Engineer",
+    "company": "Flipkart",
+    "location": "Hyderabad",
+    "experience_level": "Fresher",
+    "skills": [
+      "Prompt Engineering",
+      "PyTorch",
+      "Docker",
+      "FAISS"
+    ],
+    "description": "Flipkart is hiring an Associate LLM Engineer in Hyderabad to help design, build, and maintain LLM evaluation and guardrail frameworks. Day-to-day responsibilities include using Prompt Engineering, PyTorch, Docker and FAISS to index domain corpora and improve retrieval precision."
+  },
+  {
+    "id": 15,
+    "title": "Associate Search Engineer",
+    "company": "Zomato",
+    "location": "Hyderabad",
+    "experience_level": "Fresher",
+    "skills": [
+      "FAISS",
+      "BM25",
+      "SpaCy",
+      "PyTorch",
+      "Hugging Face"
+    ],
+    "description": "As an Associate Search Engineer at Zomato in Hyderabad, you will contribute production code and tests supporting hybrid lexical and vector search ranking. You will work extensively with FAISS, BM25, SpaCy, alongside PyTorch, to serve fast semantic search endpoints across structured and unstructured data."
+  },
+  {
+    "id": 16,
+    "title": "Backend SDE Intern",
+    "company": "Freshworks",
+    "location": "Remote",
+    "experience_level": "Intern",
+    "skills": [
+      "Go",
+      "Kubernetes",
+      "Java",
+      "Docker"
+    ],
+    "description": "As a Backend SDE Intern on the Core Backend team at Freshworks (Remote), you will help prototype and evaluate event-driven asynchronous processing systems. Day-to-day responsibilities include using Go, Kubernetes, Java and Docker to ship fault-tolerant services with strong observability. Strong fundamentals in problem solving and collaborative Git workflows will help you succeed."
+  },
+  {
+    "id": 17,
+    "title": "Software Engineering Intern",
+    "company": "Freshworks",
+    "location": "Remote",
+    "experience_level": "Intern",
+    "skills": [
+      "Go",
+      "Kafka",
+      "PostgreSQL",
+      "Python"
+    ],
+    "description": "Join Freshworks's Core Backend team as a Software Engineering Intern remotely and gain hands-on experience building high-throughput distributed microservices. In this role, you will leverage Go, Kafka, PostgreSQL with Python to reduce p99 latency and scale core transactional data stores."
+  },
+  {
+    "id": 18,
+    "title": "Full-Stack Software Engineer",
+    "company": "Gupshup",
+    "location": "Bengaluru",
+    "experience_level": "Mid",
+    "skills": [
+      "Tailwind CSS",
+      "GraphQL",
+      "Python",
+      "TypeScript",
+      "PostgreSQL"
+    ],
+    "description": "As a Full-Stack Software Engineer at Gupshup in Bengaluru, you will lead technical design decisions while advancing customer-facing web applications and workflows. You will work extensively with Tailwind CSS, GraphQL, Python, alongside TypeScript, to deliver responsive user experiences backed by clean APIs."
+  },
+  {
+    "id": 19,
+    "title": "Data Analyst",
+    "company": "Atlassian",
+    "location": "Hyderabad",
+    "experience_level": "Fresher",
+    "skills": [
+      "SQL",
+      "dbt",
+      "Power BI",
+      "Excel"
+    ],
+    "description": "As a Data Analyst at Atlassian in Hyderabad, you will contribute production code and tests supporting marketplace supply and demand health metrics. You will work extensively with SQL, dbt, Power BI, alongside Excel, to build clean data marts and surface clear insights for stakeholders. Ideal candidates bring solid computer science fundamentals and a drive to ship reliable software."
+  },
+  {
+    "id": 20,
+    "title": "Associate Data Engineer",
+    "company": "Hasura",
+    "location": "Bengaluru",
+    "experience_level": "Fresher",
+    "skills": [
+      "Apache Spark",
+      "Airflow",
+      "Kafka",
+      "SQL",
+      "Snowflake",
+      "AWS"
+    ],
+    "description": "As an Associate Data Engineer at Hasura in Bengaluru, you will contribute production code and tests supporting scalable batch and streaming ETL pipelines. Day-to-day responsibilities include using Apache Spark, Airflow, Kafka and SQL to orchestrate reliable data workflows and enforce schema contracts."
+  },
+  {
+    "id": 21,
+    "title": "Applied Analytics Intern",
+    "company": "Acko",
+    "location": "Hyderabad",
+    "experience_level": "Intern",
+    "skills": [
+      "Scikit-learn",
+      "XGBoost",
+      "SQL",
+      "Statistics",
+      "Python",
+      "Jupyter"
+    ],
+    "description": "Join Acko's Decision Science team as an Applied Analytics Intern in Hyderabad and gain hands-on experience building experimentation and causal inference frameworks. You will work extensively with Scikit-learn, XGBoost, SQL, alongside Statistics, to translate statistical findings into actionable product models."
+  },
+  {
+    "id": 22,
+    "title": "Cloud Infrastructure Intern",
+    "company": "Zomato",
+    "location": "Remote",
+    "experience_level": "Intern",
+    "skills": [
+      "AWS",
+      "Triton",
+      "Kubernetes",
+      "GitHub Actions",
+      "Docker"
+    ],
+    "description": "Zomato is looking for a Cloud Infrastructure Intern (Remote) to collaborate with engineers on infrastructure-as-code across multi-region cloud environments. You will work extensively with AWS, Triton, Kubernetes, alongside GitHub Actions, to harden release pipelines and streamline developer tooling."
+  },
+  {
+    "id": 23,
+    "title": "SDE II - Full Stack",
+    "company": "Zomato",
+    "location": "Gurugram",
+    "experience_level": "Mid",
+    "skills": [
+      "Tailwind CSS",
+      "GraphQL",
+      "PostgreSQL",
+      "Python",
+      "Next.js",
+      "TypeScript"
+    ],
+    "description": "Zomato seeks an experienced SDE II - Full Stack in Gurugram to own the architecture and delivery of customer-facing web applications and workflows. In this role, you will leverage Tailwind CSS, GraphQL, PostgreSQL with Python to iterate rapidly on product experiments and backend integrations."
+  },
+  {
+    "id": 24,
+    "title": "Machine Learning Engineer I",
+    "company": "Swiggy",
+    "location": "Bengaluru",
+    "experience_level": "Fresher",
+    "skills": [
+      "Feature Stores",
+      "Kubernetes",
+      "SQL",
+      "Scikit-learn"
+    ],
+    "description": "Join the Machine Learning group at Swiggy (Bengaluru) as a Machine Learning Engineer I working closely with leads on end-to-end model training and serving pipelines. In this role, you will leverage Feature Stores, Kubernetes, SQL with Scikit-learn to train, validate, and deploy predictive models into production. You will partner with cross-functional teams while growing through peer reviews and production ownership."
+  },
+  {
+    "id": 25,
+    "title": "UI Engineering Intern",
+    "company": "Razorpay",
+    "location": "Gurugram",
+    "experience_level": "Intern",
+    "skills": [
+      "Playwright",
+      "JavaScript",
+      "Next.js",
+      "Vite",
+      "TypeScript",
+      "Redux"
+    ],
+    "description": "As a UI Engineering Intern on the Web Platform team at Razorpay (Gurugram), you will help prototype and evaluate real-time collaborative browser interfaces. Day-to-day responsibilities include using Playwright, JavaScript, Next.js and Vite to craft modular UI components and maintain automated browser tests. Strong fundamentals in problem solving and collaborative Git workflows will help you succeed."
+  },
+  {
+    "id": 26,
+    "title": "Associate Backend Engineer",
+    "company": "Zepto",
+    "location": "Remote",
+    "experience_level": "Fresher",
+    "skills": [
+      "PostgreSQL",
+      "Kubernetes",
+      "Java",
+      "Go",
+      "FastAPI",
+      "Redis"
+    ],
+    "description": "Join the Core Backend group at Zepto (Remote) as an Associate Backend Engineer working closely with leads on low-latency transaction and ledger APIs. In this role, you will leverage PostgreSQL, Kubernetes, Java with Go to reduce p99 latency and scale core transactional data stores."
+  },
+  {
+    "id": 27,
+    "title": "Platform Engineer",
+    "company": "Meesho",
+    "location": "Bengaluru",
+    "experience_level": "Mid",
+    "skills": [
+      "Prometheus",
+      "GitHub Actions",
+      "AWS",
+      "Triton"
+    ],
+    "description": "As a Platform Engineer at Meesho in Bengaluru, you will lead technical design decisions while advancing infrastructure-as-code across multi-region cloud environments. Day-to-day responsibilities include using Prometheus, GitHub Actions, AWS and Triton to automate container deployments and improve cluster utilization."
+  },
+  {
+    "id": 28,
+    "title": "Full-Stack Software Engineer",
+    "company": "Acko",
+    "location": "Bengaluru",
+    "experience_level": "Mid",
+    "skills": [
+      "Python",
+      "PostgreSQL",
+      "TypeScript",
+      "React"
+    ],
+    "description": "Acko seeks an experienced Full-Stack Software Engineer in Bengaluru to own the architecture and delivery of interactive SaaS analytics workspaces. You will work extensively with Python, PostgreSQL, TypeScript, alongside React, to deliver responsive user experiences backed by clean APIs. You will collaborate with product managers and peer engineers to balance reliability, speed, and business impact."
+  },
+  {
+    "id": 29,
+    "title": "SDE II - Frontend",
+    "company": "Hasura",
+    "location": "Remote",
+    "experience_level": "Mid",
+    "skills": [
+      "Vite",
+      "Redux",
+      "CSS3",
+      "HTML5"
+    ],
+    "description": "Join Hasura's Web Platform team (Remote) as an SDE II - Frontend to scale and optimize high-performance single-page web applications. Day-to-day responsibilities include using Vite, Redux, CSS3 and HTML5 to improve rendering performance across desktop and mobile viewports. You will collaborate with product managers and peer engineers to balance reliability, speed, and business impact."
+  },
+  {
+    "id": 30,
+    "title": "Data Analyst Intern",
+    "company": "Atlassian",
+    "location": "Remote",
+    "experience_level": "Intern",
+    "skills": [
+      "Power BI",
+      "Pandas",
+      "SQL",
+      "dbt"
+    ],
+    "description": "Atlassian is looking for a Data Analyst Intern (Remote) to collaborate with engineers on product adoption and cohort retention tracking. You will work extensively with Power BI, Pandas, SQL, alongside dbt, to build clean data marts and surface clear insights for stakeholders."
+  },
+  {
+    "id": 31,
+    "title": "Applied ML Engineer",
+    "company": "Sprinklr",
+    "location": "Remote",
+    "experience_level": "Mid",
+    "skills": [
+      "Docker",
+      "Feature Stores",
+      "SQL",
+      "MLflow",
+      "TensorFlow",
+      "PyTorch"
+    ],
+    "description": "Join Sprinklr's Machine Learning team (Remote) as an Applied ML Engineer to scale and optimize end-to-end model training and serving pipelines. You will work extensively with Docker, Feature Stores, SQL, alongside MLflow, to monitor model drift and optimize feature pipelines."
+  },
+  {
+    "id": 32,
+    "title": "Backend Software Engineer",
+    "company": "Krutrim",
+    "location": "Bengaluru",
+    "experience_level": "Mid",
+    "skills": [
+      "FastAPI",
+      "PostgreSQL",
+      "Docker",
+      "Python",
+      "Redis"
+    ],
+    "description": "Join Krutrim's Core Backend team (Bengaluru) as a Backend Software Engineer to scale and optimize event-driven asynchronous processing systems. Day-to-day responsibilities include using FastAPI, PostgreSQL, Docker and Python to ship fault-tolerant services with strong observability. You will collaborate with product managers and peer engineers to balance reliability, speed, and business impact."
+  },
+  {
+    "id": 33,
+    "title": "Data Analyst Intern",
+    "company": "Zerodha",
+    "location": "Bengaluru",
+    "experience_level": "Intern",
+    "skills": [
+      "BigQuery",
+      "Power BI",
+      "Looker",
+      "Python"
+    ],
+    "description": "Zerodha is looking for a Data Analyst Intern (Bengaluru) to collaborate with engineers on executive KPI dashboards and self-serve reporting. Day-to-day responsibilities include using BigQuery, Power BI, Looker and Python to audit metric definitions and automate recurring reporting suites. Strong fundamentals in problem solving and collaborative Git workflows will help you succeed."
+  },
+  {
+    "id": 34,
+    "title": "Junior MLOps Engineer",
+    "company": "Postman",
+    "location": "Bengaluru",
+    "experience_level": "Fresher",
+    "skills": [
+      "Prometheus",
+      "Kubernetes",
+      "Triton",
+      "Python",
+      "AWS"
+    ],
+    "description": "Join the Cloud & MLOps group at Postman (Bengaluru) as a Junior MLOps Engineer working closely with leads on infrastructure-as-code across multi-region cloud environments. Day-to-day responsibilities include using Prometheus, Kubernetes, Triton and Python to automate container deployments and improve cluster utilization."
+  },
+  {
+    "id": 35,
+    "title": "SDE I - Frontend",
+    "company": "Nykaa",
+    "location": "Gurugram",
+    "experience_level": "Fresher",
+    "skills": [
+      "Playwright",
+      "JavaScript",
+      "Vite",
+      "React",
+      "Next.js",
+      "Redux"
+    ],
+    "description": "Join the Web Platform group at Nykaa (Gurugram) as an SDE I - Frontend working closely with leads on core web vitals and frontend bundle optimization. Day-to-day responsibilities include using Playwright, JavaScript, Vite and React to craft modular UI components and maintain automated browser tests. Ideal candidates bring solid computer science fundamentals and a drive to ship reliable software."
+  },
+  {
+    "id": 36,
+    "title": "Data Engineer",
+    "company": "Sprinklr",
+    "location": "Gurugram",
+    "experience_level": "Mid",
+    "skills": [
+      "BigQuery",
+      "Python",
+      "Airflow",
+      "dbt"
+    ],
+    "description": "As a Data Engineer at Sprinklr in Gurugram, you will lead technical design decisions while advancing scalable batch and streaming ETL pipelines. Day-to-day responsibilities include using BigQuery, Python, Airflow and dbt to orchestrate reliable data workflows and enforce schema contracts. Proven experience debugging production bottlenecks and championing engineering best practices is valued."
+  },
+  {
+    "id": 37,
+    "title": "Data Engineer",
+    "company": "Swiggy",
+    "location": "Hyderabad",
+    "experience_level": "Mid",
+    "skills": [
+      "Kafka",
+      "Snowflake",
+      "SQL",
+      "Airflow",
+      "Apache Spark"
+    ],
+    "description": "Join Swiggy's Data Platform team (Hyderabad) as a Data Engineer to scale and optimize cloud data warehouse and lakehouse modeling. Day-to-day responsibilities include using Kafka, Snowflake, SQL and Airflow to optimize analytical queries and reduce pipeline runtimes. You will collaborate with product managers and peer engineers to balance reliability, speed, and business impact."
+  },
+  {
+    "id": 38,
+    "title": "Platform Engineer",
+    "company": "Razorpay",
+    "location": "Remote",
+    "experience_level": "Mid",
+    "skills": [
+      "Triton",
+      "Kubernetes",
+      "Terraform",
+      "Docker",
+      "Ray",
+      "Python"
+    ],
+    "description": "Razorpay seeks an experienced Platform Engineer remotely to own the architecture and delivery of GPU cluster orchestration and model serving. You will work extensively with Triton, Kubernetes, Terraform, alongside Docker, to automate container deployments and improve cluster utilization. You will collaborate with product managers and peer engineers to balance reliability, speed, and business impact."
+  },
+  {
+    "id": 39,
+    "title": "Junior Data Scientist",
+    "company": "Sarvam AI",
+    "location": "Hyderabad",
+    "experience_level": "Fresher",
+    "skills": [
+      "SQL",
+      "Scikit-learn",
+      "PySpark",
+      "Statistics",
+      "Pandas",
+      "XGBoost"
+    ],
+    "description": "Sarvam AI is hiring a Junior Data Scientist in Hyderabad to help design, build, and maintain customer retention and lifetime value modeling. Day-to-day responsibilities include using SQL, Scikit-learn, PySpark and Statistics to analyze large behavioral datasets and validate hypotheses rigorously. You will partner with cross-functional teams while growing through peer reviews and production ownership."
+  },
+  {
+    "id": 40,
+    "title": "Search Relevance Intern",
+    "company": "Chargebee",
+    "location": "Gurugram",
+    "experience_level": "Intern",
+    "skills": [
+      "SpaCy",
+      "Hugging Face",
+      "FastAPI",
+      "Sentence-Transformers",
+      "Python",
+      "BM25"
+    ],
+    "description": "As a Search Relevance Intern on the Search & NLP team at Chargebee (Gurugram), you will help prototype and evaluate hybrid lexical and vector search ranking. In this role, you will leverage SpaCy, Hugging Face, FastAPI with Sentence-Transformers to serve fast semantic search endpoints across structured and unstructured data."
+  },
+  {
+    "id": 41,
+    "title": "NLP Engineering Intern",
+    "company": "Zomato",
+    "location": "Gurugram",
+    "experience_level": "Intern",
+    "skills": [
+      "SpaCy",
+      "FastAPI",
+      "Python",
+      "PyTorch",
+      "FAISS",
+      "Hugging Face"
+    ],
+    "description": "Join Zomato's Search & NLP team as an NLP Engineering Intern in Gurugram and gain hands-on experience building multilingual text classification pipelines. Day-to-day responsibilities include using SpaCy, FastAPI, Python and PyTorch to serve fast semantic search endpoints across structured and unstructured data."
+  },
+  {
+    "id": 42,
+    "title": "SDE II - Frontend",
+    "company": "Pine Labs",
+    "location": "Remote",
+    "experience_level": "Mid",
+    "skills": [
+      "Redux",
+      "Next.js",
+      "CSS3",
+      "HTML5"
+    ],
+    "description": "Join Pine Labs's Web Platform team (Remote) as an SDE II - Frontend to scale and optimize real-time collaborative browser interfaces. Day-to-day responsibilities include using Redux, Next.js, CSS3 and HTML5 to improve rendering performance across desktop and mobile viewports."
+  },
+  {
+    "id": 43,
+    "title": "Data Pipeline Intern",
+    "company": "Groww",
+    "location": "Remote",
+    "experience_level": "Intern",
+    "skills": [
+      "SQL",
+      "dbt",
+      "Airflow",
+      "BigQuery"
+    ],
+    "description": "Groww is looking for a Data Pipeline Intern (Remote) to collaborate with engineers on near-real-time event ingestion architectures. You will work extensively with SQL, dbt, Airflow, alongside BigQuery, to optimize analytical queries and reduce pipeline runtimes. Strong fundamentals in problem solving and collaborative Git workflows will help you succeed."
+  },
+  {
+    "id": 44,
+    "title": "Junior ML Engineer",
+    "company": "Sarvam AI",
+    "location": "Bengaluru",
+    "experience_level": "Fresher",
+    "skills": [
+      "Kubernetes",
+      "MLflow",
+      "Scikit-learn",
+      "Feature Stores"
+    ],
+    "description": "As a Junior ML Engineer at Sarvam AI in Bengaluru, you will contribute production code and tests supporting demand forecasting and personalization engines. You will work extensively with Kubernetes, MLflow, Scikit-learn, alongside Feature Stores, to train, validate, and deploy predictive models into production. Ideal candidates bring solid computer science fundamentals and a drive to ship reliable software."
+  },
+  {
+    "id": 45,
+    "title": "Applied ML Intern",
+    "company": "Nykaa",
+    "location": "Remote",
+    "experience_level": "Intern",
+    "skills": [
+      "SQL",
+      "Docker",
+      "TensorFlow",
+      "Python"
+    ],
+    "description": "Join Nykaa's Machine Learning team as an Applied ML Intern remotely and gain hands-on experience building real-time ranking and recommendation models. Day-to-day responsibilities include using SQL, Docker, TensorFlow and Python to monitor model drift and optimize feature pipelines. Strong fundamentals in problem solving and collaborative Git workflows will help you succeed."
+  },
+  {
+    "id": 46,
+    "title": "NLP Engineer",
+    "company": "Sarvam AI",
+    "location": "Hyderabad",
+    "experience_level": "Mid",
+    "skills": [
+      "Hugging Face",
+      "FastAPI",
+      "Elasticsearch",
+      "BM25",
+      "PyTorch",
+      "FAISS"
+    ],
+    "description": "Join Sarvam AI's Search & NLP team (Hyderabad) as an NLP Engineer to scale and optimize cross-encoder reranking and semantic matching. Day-to-day responsibilities include using Hugging Face, FastAPI, Elasticsearch and BM25 to serve fast semantic search endpoints across structured and unstructured data. You will collaborate with product managers and peer engineers to balance reliability, speed, and business impact."
+  },
+  {
+    "id": 47,
+    "title": "AI Engineer",
+    "company": "Groww",
+    "location": "Gurugram",
+    "experience_level": "Mid",
+    "skills": [
+      "Docker",
+      "LangChain",
+      "FastAPI",
+      "PyTorch"
+    ],
+    "description": "As an AI Engineer at Groww in Gurugram, you will lead technical design decisions while advancing multi-agent orchestration workflows. In this role, you will leverage Docker, LangChain, FastAPI with PyTorch to index domain corpora and improve retrieval precision."
+  },
+  {
+    "id": 48,
+    "title": "Data Pipeline Intern",
+    "company": "CRED",
+    "location": "Gurugram",
+    "experience_level": "Intern",
+    "skills": [
+      "dbt",
+      "Airflow",
+      "Apache Spark",
+      "SQL"
+    ],
+    "description": "As a Data Pipeline Intern on the Data Platform team at CRED (Gurugram), you will help prototype and evaluate cloud data warehouse and lakehouse modeling. In this role, you will leverage dbt, Airflow, Apache Spark with SQL to orchestrate reliable data workflows and enforce schema contracts. You will participate in code reviews, design discussions, and mentored sprint deliveries."
+  },
+  {
+    "id": 49,
+    "title": "Junior Data Scientist",
+    "company": "Nykaa",
+    "location": "Hyderabad",
+    "experience_level": "Fresher",
+    "skills": [
+      "Pandas",
+      "PySpark",
+      "Python",
+      "A/B Testing",
+      "XGBoost"
+    ],
+    "description": "Join the Decision Science group at Nykaa (Hyderabad) as a Junior Data Scientist working closely with leads on dynamic pricing and marketplace optimization. Day-to-day responsibilities include using Pandas, PySpark, Python and A/B Testing to translate statistical findings into actionable product models. You will partner with cross-functional teams while growing through peer reviews and production ownership."
+  },
+  {
+    "id": 50,
+    "title": "Software Engineer I",
+    "company": "Sarvam AI",
+    "location": "Bengaluru",
+    "experience_level": "Fresher",
+    "skills": [
+      "React",
+      "GraphQL",
+      "Node.js",
+      "TypeScript"
+    ],
+    "description": "Sarvam AI is hiring a Software Engineer I in Bengaluru to help design, build, and maintain customer-facing web applications and workflows. In this role, you will leverage React, GraphQL, Node.js with TypeScript to deliver responsive user experiences backed by clean APIs."
+  }
+]
